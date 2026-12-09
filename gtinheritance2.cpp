@@ -1,6 +1,7 @@
 #include <iostream>
 #include <iomanip>
 #include <string>
+#include <cmath>
 using namespace std;
 
 class Number {
@@ -61,7 +62,7 @@ int main() {
     dec1.multiply(dec2);
 
     cout<<fixed<<setprecision(dec1.getDecimalPlaces());
-    cout<<"DecimalNumber Result (Multiplication): "<<static_cast<double>(dec1.getRawValue())/pow(10, dec1.getDecimalPlaces())<<endl;
+    cout<<"DecimalNumber Result (Multiplication): "<<static_cast<double>(dec1.getRawValue())/std::pow(10, dec1.getDecimalPlaces())<<endl;
 
     return 0;
 }
